@@ -1,0 +1,1998 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Geopolitics in Language — Sino-Japanese Relations Over Time</title>
+    <meta
+      content="Seventy years of Chinese text, two corpora, three studies: how sentiment, identity and historical memory co-evolve with geopolitics in Sino-Japanese relations. Journal of Social Issues (2025), open access."
+      name="description"
+    />
+    <meta content="Zhicong Chen" name="author" />
+    <meta content="#ffffff" media="(prefers-color-scheme: light)" name="theme-color" />
+    <meta content="#0e0e10" media="(prefers-color-scheme: dark)" name="theme-color" />
+    <meta content="website" property="og:type" />
+    <meta content="Geopolitics in Language: A Psychological View of Sino-Japanese Relations Over Time" property="og:title" />
+    <meta
+      content="Diachronic word embeddings of People's Daily (1950–2019) and Google Books Chinese, Japanese Diet records, and the psychology literature. Journal of Social Issues, 81(4), e70025."
+      property="og:description"
+    />
+    <meta content="https://zhicongchen.github.io/geopolitics-in-language/" property="og:url" />
+    <meta content="summary" name="twitter:card" />
+    <script>
+      // Apply a saved theme choice before the page paints (shared with zhicongchen.github.io).
+      try {
+        const saved = localStorage.getItem("theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (e) {}
+    </script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400;1,700&amp;family=Noto+Sans+SC:wght@400;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* ---------------------------------------------------------------
+         Design tokens — same palette and type as zhicongchen.github.io
+         --------------------------------------------------------------- */
+      :root {
+        --paper: #ffffff;
+        --surface: #ffffff;
+        --ink: #111111;
+        --accent: #111111;
+        --on-dark: #ffffff;
+
+        --ink-soft: #333333;
+        --muted: #666666;
+        --line: rgba(0, 0, 0, 0.13);
+        --sunken: #f5f5f5;
+        --accent-text: #111111;
+        --accent-dark: #555555;
+        --accent-tint: rgba(0, 0, 0, 0.3);
+        --shadow: 0 24px 70px rgba(0, 0, 0, 0.07);
+
+        --panel: #111111;
+        --on-panel: #ffffff;
+        --on-panel-muted: rgba(255, 255, 255, 0.68);
+        --panel-line: rgba(255, 255, 255, 0.22);
+        --header-bg: rgba(255, 255, 255, 0.85);
+        color-scheme: light;
+
+        --sans: "Quattrocento Sans", "Noto Sans SC", "Segoe UI", Helvetica, Arial, "PingFang SC", sans-serif;
+        --mono: var(--sans);
+        --cjk: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        --code: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+        --max-width: 1180px;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --paper: #0e0e10;
+          --surface: #151518;
+          --ink: #ececec;
+          --accent: #ececec;
+          --on-dark: #111111;
+          --ink-soft: #cfcfcf;
+          --muted: #9b9b9b;
+          --line: rgba(255, 255, 255, 0.14);
+          --sunken: #1c1c20;
+          --accent-text: #f2f2f2;
+          --accent-dark: #b5b5b5;
+          --accent-tint: rgba(255, 255, 255, 0.3);
+          --shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+          --panel: #1e1e22;
+          --on-panel: #f0f0f0;
+          --on-panel-muted: rgba(240, 240, 240, 0.68);
+          --panel-line: rgba(255, 255, 255, 0.16);
+          --header-bg: rgba(14, 14, 16, 0.85);
+          color-scheme: dark;
+        }
+      }
+
+      :root[data-theme="dark"] {
+        --paper: #0e0e10;
+        --surface: #151518;
+        --ink: #ececec;
+        --accent: #ececec;
+        --on-dark: #111111;
+        --ink-soft: #cfcfcf;
+        --muted: #9b9b9b;
+        --line: rgba(255, 255, 255, 0.14);
+        --sunken: #1c1c20;
+        --accent-text: #f2f2f2;
+        --accent-dark: #b5b5b5;
+        --accent-tint: rgba(255, 255, 255, 0.3);
+        --shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+        --panel: #1e1e22;
+        --on-panel: #f0f0f0;
+        --on-panel-muted: rgba(240, 240, 240, 0.68);
+        --panel-line: rgba(255, 255, 255, 0.16);
+        --header-bg: rgba(14, 14, 16, 0.85);
+        color-scheme: dark;
+      }
+
+      /* ---------------------------------------------------------------
+         Base
+         --------------------------------------------------------------- */
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 82px;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--sans);
+        line-height: 1.65;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: inherit;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.22em;
+      }
+
+      a:hover {
+        color: var(--accent-text);
+      }
+
+      button,
+      a {
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        max-width: 890px;
+        margin-bottom: 20px;
+        font-size: clamp(2.5rem, 4.8vw, 4.3rem);
+        font-weight: 300;
+        letter-spacing: -0.03em;
+        line-height: 1.02;
+      }
+
+      h1 b {
+        font-weight: 700;
+      }
+
+      h2 {
+        max-width: 850px;
+        margin-bottom: 18px;
+        font-size: clamp(2.05rem, 4.25vw, 3.9rem);
+        font-weight: 400;
+        letter-spacing: -0.025em;
+        line-height: 1.02;
+      }
+
+      h3 {
+        font-size: 1.7rem;
+        font-weight: 400;
+        letter-spacing: -0.015em;
+        line-height: 1.15;
+      }
+
+      .container {
+        width: min(calc(100% - 40px), var(--max-width));
+        margin-inline: auto;
+      }
+
+      .cjk {
+        font-family: var(--cjk);
+      }
+
+      .skip-link {
+        position: fixed;
+        z-index: 1000;
+        top: 12px;
+        left: 12px;
+        padding: 10px 14px;
+        transform: translateY(-160%);
+        border-radius: 999px;
+        background: var(--ink);
+        color: var(--on-dark);
+      }
+
+      .skip-link:focus {
+        transform: translateY(0);
+      }
+
+      /* ---------------------------------------------------------------
+         Header / navigation
+         --------------------------------------------------------------- */
+      .site-header {
+        position: sticky;
+        z-index: 100;
+        top: 0;
+        border-bottom: 1px solid transparent;
+        background: var(--header-bg);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        transition:
+          border-color 180ms ease,
+          box-shadow 180ms ease;
+      }
+
+      .site-header.scrolled {
+        border-color: var(--line);
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+      }
+
+      .nav {
+        display: flex;
+        min-height: 70px;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 1.4rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+
+      .brand-mark {
+        display: grid;
+        width: 32px;
+        height: 32px;
+        place-items: center;
+        border: 1px solid var(--ink);
+        border-radius: 50%;
+        font-size: 0.72rem;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        font-size: 1.1rem;
+        font-weight: 700;
+        letter-spacing: 0.015em;
+        text-decoration: none;
+      }
+
+      .nav-links a:hover,
+      .nav-links a.active {
+        color: var(--ink);
+      }
+
+      .nav-end {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+      }
+
+      .theme-toggle {
+        display: grid;
+        width: 34px;
+        height: 34px;
+        padding: 0;
+        place-items: center;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        background: transparent;
+        color: var(--ink);
+        cursor: pointer;
+        transition: border-color 150ms ease;
+      }
+
+      .theme-toggle:hover {
+        border-color: var(--ink);
+      }
+
+      .theme-toggle:focus-visible {
+        outline: 2px solid var(--ink);
+        outline-offset: 3px;
+      }
+
+      .theme-toggle svg {
+        width: 17px;
+        height: 17px;
+      }
+
+      .theme-toggle .icon-sun {
+        display: none;
+      }
+
+      :root[data-theme="dark"] .theme-toggle .icon-sun {
+        display: block;
+      }
+
+      :root[data-theme="dark"] .theme-toggle .icon-moon {
+        display: none;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) .theme-toggle .icon-sun {
+          display: block;
+        }
+
+        :root:not([data-theme="light"]) .theme-toggle .icon-moon {
+          display: none;
+        }
+      }
+
+      .menu-button {
+        display: none;
+        border: 0;
+        background: transparent;
+        color: var(--ink);
+        font: inherit;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      /* ---------------------------------------------------------------
+         Buttons
+         --------------------------------------------------------------- */
+      .button {
+        display: inline-flex;
+        min-height: 46px;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        padding: 10px 17px;
+        border: 1px solid var(--ink);
+        border-radius: 999px;
+        font-size: 0.88rem;
+        font-weight: 700;
+        text-decoration: none;
+        transition:
+          transform 150ms ease,
+          background 150ms ease,
+          color 150ms ease;
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+        color: inherit;
+      }
+
+      .button.primary {
+        background: var(--ink);
+        color: var(--on-dark);
+      }
+
+      .button.primary:hover {
+        color: var(--on-dark);
+      }
+
+      .button.secondary {
+        background: var(--surface);
+      }
+
+      /* ---------------------------------------------------------------
+         Hero
+         --------------------------------------------------------------- */
+      .hero {
+        padding: 96px 0 88px;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+        align-items: center;
+        gap: clamp(48px, 7vw, 112px);
+      }
+
+      .hero-kicker,
+      .section-kicker {
+        color: var(--accent-text);
+        font-size: 0.76rem;
+        font-weight: 700;
+        letter-spacing: 0.11em;
+        text-transform: uppercase;
+      }
+
+      .hero-kicker {
+        margin-bottom: 22px;
+        color: var(--muted);
+      }
+
+      .subtitle {
+        margin: 0 0 10px;
+        color: var(--muted);
+        font-size: clamp(1.05rem, 0.4rem + 1.3vw, 1.35rem);
+        line-height: 1.45;
+      }
+
+      .zh {
+        margin: 0 0 30px;
+        color: var(--muted);
+        font-family: var(--cjk);
+        font-size: clamp(0.92rem, 1.2vw, 1.05rem);
+        letter-spacing: 0.04em;
+      }
+
+      .hero-lede {
+        max-width: 640px;
+        margin-bottom: 28px;
+        color: var(--ink-soft);
+        font-size: clamp(1.1rem, 1.45vw, 1.28rem);
+        line-height: 1.6;
+      }
+
+      .hero-pub {
+        display: grid;
+        gap: 4px;
+        max-width: 640px;
+        margin-bottom: 30px;
+        padding: 12px 18px;
+        border: 1px solid var(--line);
+        border-left: 3px solid var(--accent);
+        background: var(--sunken);
+        font-size: 1rem;
+        line-height: 1.5;
+      }
+
+      .hero-pub-label {
+        font-size: 0.72rem;
+        letter-spacing: 0.1em;
+        opacity: 0.75;
+        text-transform: uppercase;
+      }
+
+      .hero-pub .authors {
+        font-weight: 700;
+      }
+
+      .hero-pub .venue {
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .field {
+        width: 100%;
+        max-width: 480px;
+        margin: 0;
+        justify-self: end;
+      }
+
+      .field-frame {
+        position: relative;
+        aspect-ratio: 1 / 1;
+        border: 1px solid var(--line);
+        background: var(--surface);
+        box-shadow: var(--shadow);
+      }
+
+      .field canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
+      .field figcaption {
+        margin-top: 14px;
+        color: var(--muted);
+        font-size: 0.82rem;
+        line-height: 1.5;
+      }
+
+      /* ---------------------------------------------------------------
+         Section scaffolding
+         --------------------------------------------------------------- */
+      .section {
+        padding: 112px 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .section-heading,
+      .split {
+        display: grid;
+        grid-template-columns: minmax(190px, 0.42fr) minmax(0, 1fr);
+        gap: clamp(30px, 7vw, 100px);
+      }
+
+      .section-heading {
+        margin-bottom: 58px;
+      }
+
+      .section-intro {
+        max-width: 760px;
+        margin-bottom: 0;
+        color: var(--muted);
+        font-size: 1.05rem;
+      }
+
+      .split + .split {
+        margin-top: 64px;
+      }
+
+      .split-label {
+        padding-top: 4px;
+        color: var(--muted);
+        font-size: 0.76rem;
+        font-weight: 700;
+        letter-spacing: 0.11em;
+        text-transform: uppercase;
+      }
+
+      .group-label {
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+        margin: 0;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--ink);
+        color: var(--accent-text);
+        font-size: 0.76rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .group-label span {
+        color: var(--muted);
+        font-weight: 400;
+      }
+
+      .note {
+        max-width: 760px;
+        margin: 26px 0 0;
+        padding: 12px 18px;
+        border: 1px solid var(--line);
+        border-left: 3px solid var(--accent);
+        background: var(--sunken);
+        color: var(--ink-soft);
+        font-size: 0.92rem;
+        line-height: 1.55;
+      }
+
+      .note b {
+        color: var(--ink);
+      }
+
+      .small-note {
+        max-width: 760px;
+        margin: 18px 0 0;
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+
+      /* ---------------------------------------------------------------
+         01 Paper
+         --------------------------------------------------------------- */
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 18px;
+        margin: 0 0 72px;
+        padding: 0;
+        list-style: none;
+      }
+
+      .stat {
+        padding-top: 14px;
+        border-top: 1px solid var(--ink);
+      }
+
+      .stat strong {
+        display: block;
+        margin-bottom: 12px;
+        font-size: 3.1rem;
+        font-weight: 400;
+        line-height: 1;
+        letter-spacing: -0.02em;
+      }
+
+      .stat span {
+        display: block;
+        color: var(--muted);
+        font-size: 0.88rem;
+        line-height: 1.45;
+      }
+
+      .abstract {
+        max-width: 760px;
+        margin: 0;
+        color: var(--ink-soft);
+        font-size: clamp(1.05rem, 1.3vw, 1.18rem);
+        line-height: 1.7;
+      }
+
+      .meta {
+        display: grid;
+        grid-template-columns: repeat(4, auto);
+        justify-content: start;
+        gap: 14px 44px;
+        margin: 36px 0 0;
+        padding-top: 22px;
+        border-top: 1px solid var(--line);
+      }
+
+      .meta dt {
+        color: var(--muted);
+        font-size: 0.7rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      .meta dd {
+        margin: 2px 0 0;
+        font-size: 0.95rem;
+      }
+
+      /* ---------------------------------------------------------------
+         02 Studies — cards like the homepage's research themes
+         --------------------------------------------------------------- */
+      .strand-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .strand {
+        display: flex;
+        flex-direction: column;
+        border: 1px solid var(--line);
+        background: var(--surface);
+      }
+
+      .strand-head {
+        padding: 26px 26px 24px;
+        background: var(--sunken);
+      }
+
+      .strand-kicker {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px 10px;
+        margin-bottom: 22px;
+        font-size: 0.7rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      .strand-kicker > span:first-child {
+        opacity: 0.75;
+      }
+
+      .status-chip {
+        display: inline-block;
+        padding: 3px 8px;
+        border: 1px solid var(--ink);
+        border-radius: 999px;
+        background: var(--surface);
+        font-size: 0.64rem;
+        letter-spacing: 0.06em;
+        line-height: 1.4;
+        white-space: nowrap;
+      }
+
+      .strand-head h3 {
+        margin-bottom: 10px;
+        font-size: 1.4rem;
+        line-height: 1.25;
+      }
+
+      .strand-q {
+        margin: 0;
+        font-size: 0.95rem;
+        font-style: italic;
+        line-height: 1.55;
+        opacity: 0.85;
+      }
+
+      .strand-body {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        padding: 22px 26px 26px;
+      }
+
+      .strand-body > p {
+        color: var(--ink-soft);
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+
+      .strand-found {
+        margin-top: auto;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+      }
+
+      .strand-label {
+        margin-bottom: 8px;
+        color: var(--muted);
+        font-size: 0.66rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      .strand-found p {
+        margin: 0;
+        font-size: 1rem;
+        font-weight: 700;
+        line-height: 1.45;
+      }
+
+      /* ---------------------------------------------------------------
+         03 Method
+         --------------------------------------------------------------- */
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        margin: 0 0 72px;
+        padding: 0;
+        list-style: none;
+        counter-reset: s;
+        box-shadow: inset 0 0 0 1px var(--line);
+        background: color-mix(in srgb, var(--ink) 6%, var(--surface));
+      }
+
+      .steps li {
+        padding: 24px 22px;
+        counter-increment: s;
+      }
+
+      .steps li + li {
+        border-left: 1px solid var(--line);
+      }
+
+      .steps li::before {
+        display: block;
+        margin-bottom: 14px;
+        color: var(--muted);
+        font-size: 0.7rem;
+        letter-spacing: 0.1em;
+        content: counter(s, decimal-leading-zero);
+      }
+
+      .steps b {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 1.15rem;
+      }
+
+      .steps span {
+        display: block;
+        color: var(--ink-soft);
+        font-size: 0.88rem;
+        line-height: 1.5;
+      }
+
+      .wefat {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: start;
+        gap: clamp(32px, 5vw, 64px);
+      }
+
+      .wefat > * {
+        min-width: 0;
+      }
+
+      .wefat-figure {
+        padding: 18px;
+        border: 1px solid var(--line);
+        background: var(--surface);
+      }
+
+      .wefat svg {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      #wefat-svg .ring { fill: none; stroke: var(--muted); stroke-opacity: 0.5; }
+      #wefat-svg .ring.neg { stroke-dasharray: 3 4; }
+      #wefat-svg .lbl { fill: var(--muted); font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: 0.12em; }
+      #wefat-svg .pt { stroke: var(--ink); stroke-width: 1; }
+      #wefat-svg .pt.pos { fill: var(--ink); }
+      #wefat-svg .pt.neg { fill: var(--surface); }
+      #wefat-svg .word { fill: var(--ink-soft); font-family: var(--cjk); font-size: 13px; }
+      #wefat-svg .link { stroke: var(--ink); stroke-width: 0.8; }
+      #wefat-svg .link.pos { stroke-opacity: 0.35; }
+      #wefat-svg .link.neg { stroke-opacity: 0.25; stroke-dasharray: 2 3; }
+      #wefat-svg .target-dot { fill: var(--ink); }
+      #wefat-svg .target { fill: var(--ink); font-family: var(--cjk); font-size: 18px; font-weight: 700; }
+
+      .slider-row {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-top: 14px;
+        padding-top: 14px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+
+      .slider-row input[type="range"] {
+        flex: 1;
+        min-width: 0;
+        accent-color: var(--ink);
+      }
+
+      .score {
+        min-width: 100px;
+        color: var(--ink);
+        font-family: var(--code);
+        font-size: 0.85rem;
+        text-align: right;
+      }
+
+      .wefat-text h3 {
+        margin-bottom: 14px;
+        font-size: 1.55rem;
+        line-height: 1.2;
+      }
+
+      .wefat-text p {
+        color: var(--ink-soft);
+      }
+
+      .formula {
+        margin: 20px 0;
+        padding: 18px 0;
+        overflow-x: auto;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        font-size: clamp(0.9rem, 3.4vw, 1.15rem);
+        white-space: nowrap;
+      }
+
+      .formula .frac {
+        display: inline-flex;
+        flex-direction: column;
+        text-align: center;
+        vertical-align: middle;
+      }
+
+      .formula .frac span:first-child {
+        padding: 0 6px 3px;
+        border-bottom: 1.5px solid currentColor;
+      }
+
+      .formula .frac span:last-child {
+        padding: 3px 6px 0;
+      }
+
+      .terms {
+        margin-top: 96px;
+      }
+
+      .terms > h3 {
+        margin-bottom: 10px;
+      }
+
+      .term-cols {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0 44px;
+        margin-top: 30px;
+      }
+
+      .term-cols ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .term-cols li {
+        display: flex;
+        align-items: baseline;
+        gap: 16px;
+        padding: 9px 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .term-cols .w {
+        flex: 0 0 7.2em;
+        font-family: var(--cjk);
+        font-size: 1.05rem;
+        font-weight: 700;
+      }
+
+      .term-cols .g {
+        color: var(--ink-soft);
+        font-size: 0.92rem;
+      }
+
+      .term-cols li.slur .w {
+        color: var(--muted);
+        font-weight: 400;
+      }
+
+      .term-cols li.slur .g::after {
+        display: inline-block;
+        margin-left: 10px;
+        padding: 1px 7px;
+        border: 1px dashed var(--muted);
+        border-radius: 999px;
+        color: var(--muted);
+        font-size: 0.6rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        vertical-align: 1px;
+        content: "pejorative";
+      }
+
+      /* ---------------------------------------------------------------
+         04 Context
+         --------------------------------------------------------------- */
+      .arc {
+        margin: 0 0 30px;
+        color: var(--ink);
+      }
+
+      .arc svg {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .arc text {
+        font-family: var(--sans);
+      }
+
+      .timeline {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        border-top: 1px solid var(--ink);
+      }
+
+      .timeline li {
+        display: grid;
+        grid-template-columns: 100px 1fr;
+        gap: 18px;
+        padding: 17px 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .timeline time {
+        color: var(--accent-text);
+        font-size: 0.85rem;
+        font-weight: 700;
+        line-height: 1.6;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .timeline strong {
+        font-size: 1rem;
+      }
+
+      .timeline span {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      /* ---------------------------------------------------------------
+         05 Resources
+         --------------------------------------------------------------- */
+      .card-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .card {
+        padding: 27px;
+        border: 1px solid var(--line);
+        border-top: 3px solid var(--accent-tint);
+        background: var(--surface);
+      }
+
+      .card .card-kicker {
+        margin-bottom: 18px;
+        color: var(--muted);
+        font-size: 0.72rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      .card h3 {
+        margin-bottom: 14px;
+        font-size: 1.45rem;
+      }
+
+      .card p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .code-wrap {
+        position: relative;
+        margin-top: 18px;
+        border: 1px solid var(--line);
+        background: var(--sunken);
+      }
+
+      .code-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 10px 18px;
+        border-bottom: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.72rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      .copy {
+        padding: 4px 12px;
+        border: 1px solid var(--ink);
+        border-radius: 999px;
+        background: var(--surface);
+        color: var(--ink);
+        font: inherit;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        cursor: pointer;
+        transition: background 150ms ease, color 150ms ease;
+      }
+
+      .copy:hover {
+        background: var(--ink);
+        color: var(--on-dark);
+      }
+
+      pre {
+        margin: 0;
+        padding: 18px;
+        overflow-x: auto;
+        color: var(--ink);
+        font-family: var(--code);
+        font-size: 0.82rem;
+        line-height: 1.65;
+      }
+
+      pre .c {
+        color: var(--muted);
+        font-style: italic;
+      }
+
+      .access {
+        max-width: 760px;
+        margin: 26px 0 0;
+        color: var(--ink-soft);
+      }
+
+      .access a,
+      .apa a,
+      .small-note a {
+        color: var(--ink);
+        font-weight: 700;
+        text-decoration-color: var(--accent-tint);
+      }
+
+      .access a:hover,
+      .apa a:hover,
+      .small-note a:hover {
+        text-decoration-color: currentColor;
+      }
+
+      /* ---------------------------------------------------------------
+         06 Team
+         --------------------------------------------------------------- */
+      .team {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 44px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        border-top: 1px solid var(--ink);
+      }
+
+      .team li {
+        padding: 18px 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .team .name {
+        display: block;
+        margin-bottom: 3px;
+        font-size: 1.125rem;
+        font-weight: 700;
+        line-height: 1.4;
+      }
+
+      .team .aff {
+        display: block;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      /* ---------------------------------------------------------------
+         07 Cite
+         --------------------------------------------------------------- */
+      .apa {
+        max-width: 860px;
+        margin: 0;
+        padding-left: 2em;
+        color: var(--ink-soft);
+        font-size: 1.05rem;
+        text-indent: -2em;
+      }
+
+      /* ---------------------------------------------------------------
+         Contact / footer
+         --------------------------------------------------------------- */
+      .contact-panel {
+        padding: clamp(42px, 8vw, 88px);
+        background: var(--panel);
+        color: var(--on-panel);
+      }
+
+      .contact-panel h2 {
+        max-width: 800px;
+        margin-top: 14px;
+        color: var(--on-panel);
+      }
+
+      .contact-panel .section-kicker {
+        color: var(--on-panel);
+      }
+
+      .contact-panel p {
+        max-width: 720px;
+        color: var(--on-panel-muted);
+      }
+
+      .contact-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 30px;
+      }
+
+      .contact-links .button {
+        border-color: rgba(255, 255, 255, 0.35);
+        color: var(--on-panel);
+      }
+
+      .contact-links .button:hover {
+        border-color: var(--on-panel);
+        background: var(--on-panel);
+        color: var(--panel);
+      }
+
+      footer {
+        padding: 28px 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        background: var(--panel);
+        color: rgba(255, 255, 255, 0.58);
+        font-size: 0.7rem;
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px 25px;
+      }
+
+      footer a {
+        color: rgba(255, 255, 255, 0.78);
+      }
+
+      /* ---------------------------------------------------------------
+         Scroll reveal
+         --------------------------------------------------------------- */
+      .reveal {
+        opacity: 0;
+        transform: translateY(18px);
+        transition:
+          opacity 600ms ease,
+          transform 600ms ease;
+      }
+
+      .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+        }
+
+        .reveal {
+          opacity: 1;
+          transform: none;
+        }
+      }
+
+      /* ---------------------------------------------------------------
+         Responsive
+         --------------------------------------------------------------- */
+      @media (max-width: 1120px) {
+        .menu-button {
+          display: block;
+        }
+
+        .nav-links {
+          position: absolute;
+          top: 70px;
+          right: 20px;
+          left: 20px;
+          display: none;
+          padding: 18px;
+          border: 1px solid var(--line);
+          background: var(--surface);
+          box-shadow: var(--shadow);
+        }
+
+        .nav-links.open {
+          display: grid;
+        }
+
+        .strand-grid {
+          grid-template-columns: 1fr;
+        }
+
+      }
+
+      @media (max-width: 900px) {
+        .hero-grid,
+        .section-heading,
+        .split {
+          grid-template-columns: 1fr;
+        }
+
+        .section-heading {
+          gap: 18px;
+        }
+
+        .split {
+          gap: 14px;
+        }
+
+        .field {
+          max-width: 420px;
+          justify-self: start;
+        }
+
+        .stats {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          row-gap: 30px;
+        }
+
+        .meta {
+          grid-template-columns: repeat(2, auto);
+        }
+
+        .wefat {
+          grid-template-columns: 1fr;
+        }
+
+        .wefat-figure {
+          max-width: 600px;
+        }
+
+        .steps {
+          grid-template-columns: 1fr;
+        }
+
+        .steps li {
+          padding: 16px 20px;
+        }
+
+        .steps li + li {
+          border-top: 1px solid var(--line);
+          border-left: 0;
+        }
+
+        .steps li::before {
+          margin-bottom: 6px;
+        }
+      }
+
+      @media (max-width: 760px) {
+        .card-grid,
+        .term-cols,
+        .team {
+          grid-template-columns: 1fr;
+        }
+
+        .term-cols {
+          gap: 36px;
+        }
+      }
+
+      @media (max-width: 650px) {
+        .container {
+          width: min(calc(100% - 28px), var(--max-width));
+        }
+
+        .brand {
+          gap: 10px;
+          font-size: 1.15rem;
+        }
+
+        .nav-end {
+          gap: 14px;
+        }
+
+        .hero {
+          padding-top: 60px;
+        }
+
+        .section {
+          padding: 78px 0;
+        }
+
+        .contact-panel {
+          padding: 64px 0;
+        }
+
+        .timeline li {
+          grid-template-columns: 78px 1fr;
+        }
+
+        .strand-head,
+        .strand-body {
+          padding-inline: 20px;
+        }
+
+        .meta {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+    <noscript>
+      <style>
+        .reveal {
+          opacity: 1;
+          transform: none;
+        }
+      </style>
+    </noscript>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="site-header">
+      <nav aria-label="Main navigation" class="nav container">
+        <a aria-label="Zhicong Chen, main site" class="brand" href="https://zhicongchen.github.io/">
+          <span class="brand-mark">ZC</span>
+          <span>Zhicong Chen, Ph.D.</span>
+        </a>
+        <div class="nav-end">
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#paper">Paper</a></li>
+            <li><a href="#studies">Studies</a></li>
+            <li><a href="#method">Method</a></li>
+            <li><a href="#context">Context</a></li>
+            <li><a href="#resources">Resources</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#cite">Cite</a></li>
+          </ul>
+          <button aria-label="Switch to dark theme" class="theme-toggle" id="theme-toggle" type="button">
+            <svg aria-hidden="true" class="icon-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+            <svg aria-hidden="true" class="icon-sun" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.3 4.3l1.4 1.4M18.3 18.3l1.4 1.4M2.5 12h2M19.5 12h2M4.3 19.7l1.4-1.4M18.3 5.7l1.4-1.4"/></svg>
+          </button>
+          <button aria-controls="nav-links" aria-expanded="false" class="menu-button" id="menu-button">Menu</button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- =========================================================
+           Hero
+           ========================================================= -->
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="reveal">
+            <p class="hero-kicker">Journal of Social Issues · 2025 · Open Access</p>
+            <h1>Geopolitics in <b>Language</b></h1>
+            <p class="subtitle">A psychological view of Sino-Japanese relations over time</p>
+            <p class="zh" lang="zh-Hans">语言中的地缘政治：从心理学视角看中日关系的历史演变</p>
+            <p class="hero-lede">
+              How does a long, fraught relationship between two nations leave its mark on the words people use? We read seventy years of Chinese newspapers and books, eight decades of Japanese parliamentary speeches, and the psychology literature itself, and trace how sentiment, identity and historical memory move with geopolitics.
+            </p>
+            <div class="hero-pub">
+              <span class="hero-pub-label">Published article</span>
+              <span class="authors">Takeshi Hamamura, Tetsuro Kobayashi, Zhicong Chen, Sylvia Xiaohua Chen, Christian S. Chan</span>
+              <span class="venue"><i>Journal of Social Issues</i> 81(4), e70025 · 10 Oct 2025</span>
+            </div>
+            <div class="hero-actions">
+              <a class="button primary" href="https://doi.org/10.1111/josi.70025" rel="noopener" target="_blank">Read the paper ↗</a>
+              <a class="button secondary" href="https://osf.io/t8mg9/" rel="noopener" target="_blank">OSF materials ↗</a>
+              <a class="button secondary" href="https://github.com/zhicongchen/geopolitics-in-language" rel="noopener" target="_blank">Code on GitHub ↗</a>
+              <a class="button secondary" href="#cite">Cite</a>
+            </div>
+          </div>
+
+          <figure class="field reveal">
+            <div class="field-frame">
+              <canvas aria-hidden="true" id="field"></canvas>
+            </div>
+            <figcaption>Words drift through an embedding space; nearby words share contexts. Decorative illustration.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           01 Paper
+           ========================================================= -->
+      <section class="section" id="paper">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="section-kicker">01 / The paper</div>
+            <div>
+              <h2>Three domains, one relationship.</h2>
+              <p class="section-intro">Language-based methods applied to public sentiment, political discourse and academic literature, read together as a multilayered record of collective psychology.</p>
+            </div>
+          </div>
+
+          <ul class="stats reveal">
+            <li class="stat"><strong>70</strong><span>yearly embedding models of <i>People's Daily</i>, 1950–2019</span></li>
+            <li class="stat"><strong>2</strong><span>large-scale Chinese corpora: news and books</span></li>
+            <li class="stat"><strong>31</strong><span>Japan-related target terms</span></li>
+            <li class="stat"><strong>76</strong><span>years of Japanese Diet plenary records</span></li>
+            <li class="stat"><strong>3</strong><span>studies across public, political and academic discourse</span></li>
+          </ul>
+
+          <div class="split reveal">
+            <div class="split-label">Abstract</div>
+            <div>
+              <p class="abstract">This paper investigates how the historical and geopolitical relationship between China and Japan has shaped collective psychology. Using language-based methods across three domains—public sentiment, political discourse, and academic literature—we conducted three complementary analyses. First, word embedding techniques applied to two large-scale Chinese text corpora show that sentiment toward Japan improved from the 1950s to 1980s before declining, a pattern that parallels Japanese sentiment toward China. Second, topic modelling of Japanese parliamentary records reveals that discussions of China over the past eight decades have been embedded in shifting global and regional geopolitical concerns, with recurring attention to war memory and maritime disputes. Third, a review of English-language psychology literature indicates that early studies (1940s–1980s) focused on war and stereotypes; after the 1990s, research emphasized historical memory and reconciliation, and more recently, topics such as Chinese students in Japan, cross-border mobility, and business relations—mirroring growing socioeconomic interdependence. Together, these analyses provide a multilayered view of how sentiment, identity, and historical memory co-evolve with the geopolitical landscape in Sino-Japanese relations.</p>
+              <dl class="meta">
+                <div><dt>Journal</dt><dd><i>Journal of Social Issues</i></dd></div>
+                <div><dt>Issue</dt><dd>81(4), e70025</dd></div>
+                <div><dt>DOI</dt><dd><a href="https://doi.org/10.1111/josi.70025" rel="noopener" target="_blank">10.1111/josi.70025</a></dd></div>
+                <div><dt>License</dt><dd>Open access, CC BY-NC 4.0</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           02 Studies
+           ========================================================= -->
+      <section class="section" id="studies">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="section-kicker">02 / Studies</div>
+            <div>
+              <h2>Three lenses on one relationship.</h2>
+              <p class="section-intro">Each study reads a different layer of collective psychology: what the public reads, what politicians say, and what scholars ask.</p>
+            </div>
+          </div>
+
+          <div class="strand-grid">
+            <article class="strand reveal">
+              <header class="strand-head">
+                <div class="strand-kicker"><span>Study 1</span><span class="status-chip">This repository</span></div>
+                <h3>Sentiment in Chinese text</h3>
+                <p class="strand-q">Public sentiment · Chinese corpora</p>
+              </header>
+              <div class="strand-body">
+                <p>Yearly word embeddings of <i>People's Daily</i> (1950–2019) and Chinese Google Books measure how close words for Japan sit to positive and negative words, for the nation-state and for its people.</p>
+                <div class="strand-found">
+                  <div class="strand-label">Finding</div>
+                  <p>Sentiment toward Japan improved from the 1950s to the 1980s, then declined. The arc parallels Japanese sentiment toward China.</p>
+                </div>
+              </div>
+            </article>
+            <article class="strand reveal">
+              <header class="strand-head">
+                <div class="strand-kicker"><span>Study 2</span></div>
+                <h3>China in Japan's parliament</h3>
+                <p class="strand-q">Political discourse · Japanese Diet records</p>
+              </header>
+              <div class="strand-body">
+                <p>Plenary speeches from 1949–2024 that mention China, retrieved from the National Diet Library, tokenised with MeCab and analysed with structural topic models.</p>
+                <div class="strand-found">
+                  <div class="strand-label">Finding</div>
+                  <p>Talk of China has been embedded in shifting global and regional concerns, with recurring attention to war memory and maritime disputes.</p>
+                </div>
+              </div>
+            </article>
+            <article class="strand reveal">
+              <header class="strand-head">
+                <div class="strand-kicker"><span>Study 3</span></div>
+                <h3>What psychologists studied</h3>
+                <p class="strand-q">Academic literature · English-language psychology</p>
+              </header>
+              <div class="strand-body">
+                <p>A systematic search of psychology research on China and Japan, screened with ASReview, described by decade, with topic models of work from 1990 on.</p>
+                <div class="strand-found">
+                  <div class="strand-label">Finding</div>
+                  <p>The focus moved from war and stereotypes, to memory and reconciliation, to students, mobility and business.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           03 Method
+           ========================================================= -->
+      <section class="section" id="method">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="section-kicker">03 / Method</div>
+            <div>
+              <h2>Measuring sentiment with diachronic word embeddings.</h2>
+              <p class="section-intro">Word embeddings place each word in a 300-dimensional space where words used in similar contexts sit close together. One embedding per year turns a corpus into a time series of meaning, so we can ask how near “Japan” sits to “good” and to “bad” in each year.</p>
+            </div>
+          </div>
+
+          <ol class="steps reveal">
+            <li><b>Corpus</b><span><i>People's Daily</i> full text by year, and Chinese Google Books 5-grams</span></li>
+            <li><b>Segment</b><span>Clean the text, split sentences on “。”, tokenise with jieba</span></li>
+            <li><b>Embed</b><span>One skip-gram model per year: 300 dimensions, window 4, 5 epochs</span></li>
+            <li><b>Score</b><span>WEFAT effect size for each target term against sentiment lexicons</span></li>
+            <li><b>Trace</b><span>Average by category and year, then compare across corpora</span></li>
+          </ol>
+
+          <div class="wefat">
+            <div class="wefat-figure reveal">
+              <svg aria-labelledby="wefat-title wefat-desc" id="wefat-svg" role="img" viewBox="0 0 520 330">
+                <title id="wefat-title">How WEFAT works</title>
+                <desc id="wefat-desc">A target word such as 日本 sits between a cluster of positive words and a cluster of negative words. Its WEFAT score is how much closer it is to the positive cluster than to the negative cluster.</desc>
+              </svg>
+              <div class="slider-row">
+                <label for="pull">Move the target word</label>
+                <input id="pull" max="100" min="-100" type="range" value="-20" />
+                <span class="score" id="score">—</span>
+              </div>
+            </div>
+            <div class="wefat-text reveal">
+              <h3>The Word Embedding Factual Association Test</h3>
+              <p>For a target word <i>w</i>, such as <span class="cjk">日本</span>, WEFAT compares its average cosine similarity to positive words <i>A</i> with its average similarity to negative words <i>B</i>, scaled by the spread of all those similarities:</p>
+              <div aria-label="WEFAT equals mean cosine similarity with A minus mean cosine similarity with B, divided by the standard deviation over A union B" class="formula">
+                s(w) =
+                <span class="frac"><span>mean<sub>a∈A</sub> cos(w,a) − mean<sub>b∈B</sub> cos(w,b)</span><span>std<sub>x∈A∪B</sub> cos(w,x)</span></span>
+              </div>
+              <p>A positive score means the word lives in a more positive neighbourhood that year. Computing it for every term in every year produces the sentiment trajectories in the paper. Terms are kept only if they appear in at least 20 yearly vocabularies.</p>
+            </div>
+          </div>
+
+          <div class="terms">
+            <div class="split reveal">
+              <div class="split-label">Target terms</div>
+              <div>
+                <h3>How Chinese text names Japan</h3>
+                <p class="section-intro">Sentiment is measured separately for terms that name Japan as a nation-state and terms that name its people.</p>
+              </div>
+            </div>
+            <div class="term-cols reveal">
+              <div><h4 class="group-label">Nation-state <span>13</span></h4><ul id="ns"></ul></div>
+              <div><h4 class="group-label">People <span>18</span></h4><ul id="pe"></ul></div>
+            </div>
+            <p class="note reveal"><b>Ethics note.</b> Several people terms, such as <span class="cjk">倭寇</span>, <span class="cjk">小日本</span> and <span class="cjk">日本鬼子</span>, are historical slurs. They are included only to measure how language use has changed, not as endorsement. The paper discusses this further.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           04 Context
+           ========================================================= -->
+      <section class="section" id="context">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="section-kicker">04 / Context</div>
+            <div>
+              <h2>Seventy years of a changing relationship.</h2>
+              <p class="section-intro">Study 1 finds that Chinese text grew warmer toward Japan from the 1950s through the 1980s, then cooled. The milestones below give that arc its historical setting.</p>
+            </div>
+          </div>
+
+          <div class="arc reveal">
+            <svg aria-hidden="true" viewBox="0 0 760 72">
+              <g fill="currentColor" font-size="11" font-weight="700" letter-spacing="1.5">
+                <text x="0" y="14">WARMING · 1950s–1980s</text>
+                <text text-anchor="end" x="760" y="14">COOLING · 1990s–2010s</text>
+              </g>
+              <line stroke="currentColor" stroke-width="2" x1="0" x2="436" y1="28" y2="28" />
+              <line stroke="currentColor" stroke-dasharray="5 4" stroke-width="2" x1="444" x2="760" y1="28" y2="28" />
+              <line stroke="currentColor" stroke-opacity=".2" x1="0" x2="760" y1="50" y2="50" />
+              <g stroke="currentColor" stroke-opacity=".35">
+                <line x1="0.5" x2="0.5" y1="46" y2="54" /><line x1="220" x2="220" y1="46" y2="54" /><line x1="440" x2="440" y1="46" y2="54" /><line x1="660" x2="660" y1="46" y2="54" /><line x1="759.5" x2="759.5" y1="46" y2="54" />
+              </g>
+              <g fill="currentColor" fill-opacity=".55" font-size="11">
+                <text x="0" y="70">1950</text><text text-anchor="middle" x="220" y="70">1970</text>
+                <text text-anchor="middle" x="440" y="70">1990</text><text text-anchor="middle" x="660" y="70">2010</text>
+                <text text-anchor="end" x="760" y="70">2019</text>
+              </g>
+            </svg>
+          </div>
+
+          <ol class="timeline reveal">
+            <li><time>1949</time><div><strong>People's Republic of China founded.</strong> <span>Relations with Japan start without formal diplomatic ties.</span></div></li>
+            <li><time>1962</time><div><strong>Liao–Takasaki (LT) trade agreement.</strong> <span>“People-to-people” diplomacy and semi-official trade grow in the absence of recognition.</span></div></li>
+            <li><time>1972</time><div><strong>Diplomatic normalisation.</strong> <span>The Japan–China Joint Communiqué is signed in Beijing.</span></div></li>
+            <li><time>1978</time><div><strong>Treaty of Peace and Friendship.</strong> <span>Deng Xiaoping visits Japan the same year.</span></div></li>
+            <li><time>1979</time><div><strong>Japanese ODA to China begins,</strong> <span>supporting reform-era development.</span></div></li>
+            <li><time>1982</time><div><strong>Textbook controversy.</strong> <span>Disputes over how the war is portrayed bring historical memory to the fore.</span></div></li>
+            <li><time>1992</time><div><strong>Emperor Akihito visits China,</strong> <span>the first visit by a Japanese emperor.</span></div></li>
+            <li><time>2005</time><div><strong>Large anti-Japanese protests</strong> <span>in Chinese cities over textbooks and Yasukuni Shrine visits.</span></div></li>
+            <li><time>2010–12</time><div><strong>Diaoyu/Senkaku Islands disputes.</strong> <span>A 2010 trawler collision and Japan's 2012 purchase of three islands trigger protests.</span></div></li>
+            <li><time>2018</time><div><strong>Prime Minister Abe visits Beijing,</strong> <span>the first official bilateral visit by a Japanese PM in seven years.</span></div></li>
+          </ol>
+          <p class="small-note">These events are historical context compiled for this page, not data points from the paper. See Figure 2 of the paper for the measured trajectories.</p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           05 Resources
+           ========================================================= -->
+      <section class="section" id="resources">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="section-kicker">05 / Resources</div>
+            <div>
+              <h2>Embeddings for Chinese semantic change.</h2>
+              <p class="section-intro">The yearly embeddings are a general-purpose resource. Use them to study semantic change, cultural attitudes or historical discourse in Chinese, well beyond Sino-Japanese relations.</p>
+            </div>
+          </div>
+
+          <div class="card-grid">
+            <article class="card reveal">
+              <div class="card-kicker">70 models · news</div>
+              <h3><i>People's Daily</i>, 1950–2019</h3>
+              <p>Seventy yearly skip-gram models trained on China's leading state newspaper. The raw text cannot be redistributed, so only the trained models are shared.</p>
+            </article>
+            <article class="card reveal">
+              <div class="card-kicker">Yearly models · books</div>
+              <h3>Google Books Chinese</h3>
+              <p>Yearly skip-gram models trained on the Chinese portion of the public Google Books Ngram corpus, with the vocabulary limited to the 100,000 most frequent words.</p>
+            </article>
+          </div>
+
+          <div class="code-wrap reveal">
+            <div class="code-head"><span>Python · load the models</span><button class="copy" data-copy="snippet" type="button">Copy</button></div>
+<pre id="snippet">import pickle
+
+with open("Models/peoplesdaily_sgns_model_dict.pkl", "rb") as f:
+    models = pickle.load(f)
+
+<span class="c"># How did the neighbourhood of 日本 change between 1980 and 2015?</span>
+for year in ("year1980", "year2015"):
+    print(year, models[year].wv.most_similar("日本", topn=10))</pre>
+          </div>
+          <p class="access reveal">How to obtain the model files, along with the training scripts, the WEFAT pipeline and setup instructions, is described in the <a href="https://github.com/zhicongchen/geopolitics-in-language#readme" rel="noopener" target="_blank">repository README</a>. Scripts for Studies 2 and 3 are on <a href="https://osf.io/t8mg9/" rel="noopener" target="_blank">OSF</a>.</p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           06 Team
+           ========================================================= -->
+      <section class="section" id="team">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="section-kicker">06 / Team</div>
+            <div>
+              <h2>Authors.</h2>
+              <p class="section-intro">Social and cultural psychologists and computational social scientists in Australia, Japan, Singapore and Hong Kong.</p>
+            </div>
+          </div>
+          <ul class="team reveal">
+            <li><span class="name">Takeshi Hamamura</span><span class="aff">Curtin University, Perth</span></li>
+            <li><span class="name">Tetsuro Kobayashi</span><span class="aff">Waseda University, Tokyo</span></li>
+            <li><span class="name">Zhicong Chen</span><span class="aff">National University of Singapore</span></li>
+            <li><span class="name">Sylvia Xiaohua Chen</span><span class="aff">The Hong Kong Polytechnic University</span></li>
+            <li><span class="name">Christian S. Chan</span><span class="aff">International Christian University, Tokyo</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           07 Cite
+           ========================================================= -->
+      <section class="section" id="cite">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="section-kicker">07 / Cite</div>
+            <div>
+              <h2>Cite this work.</h2>
+              <p class="section-intro">If you use the paper, the embeddings or the code, please cite:</p>
+            </div>
+          </div>
+          <div class="split reveal">
+            <div class="split-label">APA</div>
+            <p class="apa">Hamamura, T., Kobayashi, T., Chen, Z., Chen, S. X., &amp; Chan, C. S. (2025). Geopolitics in language: A psychological view of Sino-Japanese relations over time. <i>Journal of Social Issues, 81</i>(4), e70025. <a href="https://doi.org/10.1111/josi.70025" rel="noopener" target="_blank">https://doi.org/10.1111/josi.70025</a></p>
+          </div>
+          <div class="split reveal">
+            <div class="split-label">BibTeX</div>
+            <div class="code-wrap" style="margin-top: 0">
+              <div class="code-head"><span>BibTeX</span><button class="copy" data-copy="bibtex" type="button">Copy BibTeX</button></div>
+<pre id="bibtex">@article{hamamura2025geopolitics,
+  title   = {Geopolitics in Language: A Psychological View of Sino-Japanese Relations Over Time},
+  author  = {Hamamura, Takeshi and Kobayashi, Tetsuro and Chen, Zhicong and Chen, Sylvia Xiaohua and Chan, Christian S.},
+  journal = {Journal of Social Issues},
+  volume  = {81},
+  number  = {4},
+  pages   = {e70025},
+  year    = {2025},
+  doi     = {10.1111/josi.70025}
+}</pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           Contact
+           ========================================================= -->
+      <section class="contact-panel" id="contact">
+        <div class="container reveal">
+          <div class="section-kicker">Contact</div>
+          <h2>Questions about the embeddings or code?</h2>
+          <p>Write to Zhicong Chen at <a href="mailto:zcchen@nus.edu.sg">zcchen@nus.edu.sg</a>.</p>
+          <div class="contact-links">
+            <a class="button" href="mailto:zcchen@nus.edu.sg">Email ↗</a>
+            <a class="button" href="https://doi.org/10.1111/josi.70025" rel="noopener" target="_blank">Paper ↗</a>
+            <a class="button" href="https://osf.io/t8mg9/" rel="noopener" target="_blank">OSF ↗</a>
+            <a class="button" href="https://github.com/zhicongchen/geopolitics-in-language" rel="noopener" target="_blank">GitHub ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <span>Paper © the authors, <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="noopener" target="_blank">CC BY-NC 4.0</a> · Code MIT · Model bundles research use only · Analysis outputs CC BY 4.0</span>
+        <a href="https://zhicongchen.github.io/">← Back to zhicongchen.github.io</a>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        "use strict";
+        const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+
+        /* ---------- header, menu ---------- */
+        const header = document.getElementById("site-header");
+        const menuButton = document.getElementById("menu-button");
+        const navLinks = document.getElementById("nav-links");
+        const navAnchors = [...document.querySelectorAll(".nav-links a")];
+
+        window.addEventListener("scroll", () => header.classList.toggle("scrolled", window.scrollY > 12), { passive: true });
+        menuButton.addEventListener("click", () => {
+          const open = navLinks.classList.toggle("open");
+          menuButton.setAttribute("aria-expanded", String(open));
+        });
+        navAnchors.forEach((a) =>
+          a.addEventListener("click", () => {
+            navLinks.classList.remove("open");
+            menuButton.setAttribute("aria-expanded", "false");
+          }),
+        );
+
+        /* ---------- theme switch (same behaviour and storage key as the main site) ---------- */
+        const themeToggle = document.getElementById("theme-toggle");
+        const systemDark = window.matchMedia("(prefers-color-scheme: dark)");
+        const root = document.documentElement;
+        const themeListeners = [];
+        const currentTheme = () => root.dataset.theme || (systemDark.matches ? "dark" : "light");
+        const syncThemeUI = () => {
+          const theme = currentTheme();
+          const next = theme === "dark" ? "light" : "dark";
+          themeToggle.setAttribute("aria-label", `Switch to ${next} theme`);
+          themeToggle.title = `Switch to ${next} theme`;
+          document.querySelectorAll('meta[name="theme-color"]').forEach((meta) => {
+            if (root.dataset.theme) meta.content = theme === "dark" ? "#0e0e10" : "#ffffff";
+            else meta.content = meta.media.includes("dark") ? "#0e0e10" : "#ffffff";
+          });
+          themeListeners.forEach((fn) => fn());
+        };
+        themeToggle.addEventListener("click", () => {
+          const next = currentTheme() === "dark" ? "light" : "dark";
+          const systemTheme = systemDark.matches ? "dark" : "light";
+          try {
+            if (next === systemTheme) {
+              delete root.dataset.theme;
+              localStorage.removeItem("theme");
+            } else {
+              root.dataset.theme = next;
+              localStorage.setItem("theme", next);
+            }
+          } catch (e) {
+            if (next === systemTheme) delete root.dataset.theme;
+            else root.dataset.theme = next;
+          }
+          syncThemeUI();
+        });
+        systemDark.addEventListener("change", syncThemeUI);
+
+        /* ---------- target terms ---------- */
+        const NS = [
+          ["日本", "Japan"], ["日本国", "State of Japan"], ["日本政府", "Japanese government"],
+          ["日军", "Japanese army"], ["日本当局", "Japanese authorities"], ["日方", "the Japanese side"],
+          ["日本国家", "the Japanese state"], ["日本体制", "Japanese system / regime"], ["日方代表", "Japanese representative"],
+          ["日政府", "Japanese government (abbr.)"], ["日本官方", "Japanese officials"],
+          ["日本军国主义", "Japanese militarism"], ["日本政权", "Japanese regime"]
+        ];
+        const PE = [
+          ["日本人", "Japanese people"], ["日本人民", "the Japanese people (formal)"], ["日侨", "Japanese nationals abroad"],
+          ["日裔", "of Japanese descent"], ["日寇", "Japanese invaders", 1], ["日籍", "Japanese nationality"],
+          ["日本公民", "Japanese citizens"], ["倭人", "Wa people (archaic)"], ["倭奴", "archaic", 1],
+          ["倭子", "derogatory term", 1], ["倭寇", "wokou, “Japanese pirates”", 1], ["和人", "Wajin, Yamato people"],
+          ["和族", "Yamato ethnic group"], ["小日本", "“little Japan”", 1], ["日人", "Japanese (abbr.)"],
+          ["日本鬼子", "“Japanese devils”", 1], ["东瀛人", "people of the Eastern Sea (literary)"], ["扶桑人", "people of Fusang (literary)"]
+        ];
+        const fill = (id, arr) => {
+          const ul = document.getElementById(id);
+          arr.forEach(([w, g, slur]) => {
+            const li = document.createElement("li");
+            if (slur) li.className = "slur";
+            const a = document.createElement("span"); a.className = "w"; a.lang = "zh-Hans"; a.textContent = w;
+            const b = document.createElement("span"); b.className = "g"; b.textContent = g;
+            li.append(a, b); ul.appendChild(li);
+          });
+        };
+        fill("ns", NS); fill("pe", PE);
+
+        /* ---------- WEFAT toy (illustrative); colours come from CSS classes ---------- */
+        const svg = document.getElementById("wefat-svg");
+        const SVGNS = "http://www.w3.org/2000/svg";
+        const el = (tag, attrs, parent) => {
+          const e = document.createElementNS(SVGNS, tag);
+          for (const k in attrs) e.setAttribute(k, attrs[k]);
+          (parent || svg).appendChild(e);
+          return e;
+        };
+        let seed = 7;
+        const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+        const posC = [400, 115], negC = [120, 220];
+        const posW = ["友好", "合作", "和平", "美好", "进步", "信任"];
+        const negW = ["侵略", "敌对", "仇恨", "残暴", "威胁", "罪行"];
+        const pts = (c, words) => words.map((w, i) => {
+          const a = (i / words.length) * Math.PI * 2 + rnd() * 0.5, r = 38 + rnd() * 26;
+          return { w, x: c[0] + Math.cos(a) * r, y: c[1] + Math.sin(a) * r * 0.8 };
+        });
+        const P = pts(posC, posW), N = pts(negC, negW);
+        el("circle", { cx: posC[0], cy: posC[1], r: 78, class: "ring" });
+        el("circle", { cx: negC[0], cy: negC[1], r: 78, class: "ring neg" });
+        const lbl = (x, y, t) => { el("text", { x, y, "text-anchor": "middle", class: "lbl" }).textContent = t; };
+        lbl(posC[0], posC[1] - 90, "POSITIVE  A"); lbl(negC[0], negC[1] + 100, "NEGATIVE  B");
+        const gLines = el("g", {});
+        const drawWords = (arr, kind) => arr.forEach((p) => {
+          el("circle", { cx: p.x, cy: p.y, r: 3, class: "pt " + kind });
+          el("text", { x: p.x + 7, y: p.y + 4, class: "word" }).textContent = p.w;
+        });
+        drawWords(P, "pos"); drawWords(N, "neg");
+        const lines = [...P, ...N].map((p, i) => el("line", { x1: p.x, y1: p.y, class: "link " + (i < P.length ? "pos" : "neg") }, gLines));
+        const tDot = el("circle", { r: 6, class: "target-dot" });
+        const tTxt = el("text", { "text-anchor": "middle", class: "target" });
+        tTxt.textContent = "日本";
+        const score = document.getElementById("score"), slider = document.getElementById("pull");
+        const sim = (a, b) => Math.exp(-Math.hypot(a.x - b.x, a.y - b.y) / 170); // distance proxy, illustrative only
+        const mean = (a) => a.reduce((s, x) => s + x, 0) / a.length;
+        const sd = (a) => { const m = mean(a); return Math.sqrt(mean(a.map((x) => (x - m) ** 2))); };
+        function update() {
+          const t = (+slider.value + 100) / 200;
+          const pos = { x: negC[0] + (posC[0] - negC[0]) * t, y: negC[1] + (posC[1] - negC[1]) * t - Math.sin(t * Math.PI) * 30 };
+          tDot.setAttribute("cx", pos.x); tDot.setAttribute("cy", pos.y);
+          tTxt.setAttribute("x", pos.x); tTxt.setAttribute("y", pos.y - 14);
+          lines.forEach((l) => { l.setAttribute("x2", pos.x); l.setAttribute("y2", pos.y); });
+          const sA = P.map((p) => sim(pos, p)), sB = N.map((p) => sim(pos, p));
+          const s = (mean(sA) - mean(sB)) / sd([...sA, ...sB]);
+          score.textContent = "s(w) = " + (s >= 0 ? "+" : "−") + Math.abs(s).toFixed(2);
+        }
+        slider.addEventListener("input", update); update();
+
+        /* ---------- copy buttons ---------- */
+        document.querySelectorAll(".copy").forEach((b) => b.addEventListener("click", async () => {
+          const txt = document.getElementById(b.dataset.copy).innerText;
+          const orig = b.textContent;
+          try { await navigator.clipboard.writeText(txt); b.textContent = "Copied"; }
+          catch (e) { b.textContent = "Select & copy"; }
+          setTimeout(() => (b.textContent = orig), 1600);
+        }));
+
+        /* ---------- reveal on scroll + nav highlight ---------- */
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); }
+          });
+        }, { threshold: 0.12 });
+        document.querySelectorAll(".reveal").forEach((r) => revealObserver.observe(r));
+        const sectionObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) navAnchors.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id));
+          });
+        }, { rootMargin: "-35% 0px -58% 0px", threshold: 0 });
+        document.querySelectorAll("main section[id]").forEach((s) => sectionObserver.observe(s));
+
+        /* ---------- hero: drifting word-vector field ---------- */
+        const cv = document.getElementById("field"), ctx = cv.getContext("2d");
+        const words = ["日本", "中国", "人民", "友好", "和平", "合作", "历史", "记忆", "战争", "外交", "政府", "经济", "文化", "交流", "语言", "时间", "侵略", "信任", "进步", "威胁"];
+        let W, H, dots;
+        function size() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          W = cv.clientWidth; H = cv.clientHeight;
+          cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          seed = 11;
+          dots = Array.from({ length: Math.round((W * H) / 4200) }, () => ({
+            x: rnd() * W, y: rnd() * H, vx: (rnd() - 0.5) * 0.16, vy: (rnd() - 0.5) * 0.16,
+            g: rnd() < 0.35 ? words[Math.floor(rnd() * words.length)] : null, r: 0.8 + rnd() * 1.4
+          }));
+        }
+        let lineColor, glyphColor, cjkFont;
+        const readColors = () => {
+          lineColor = css("--muted"); glyphColor = css("--ink-soft");
+          cjkFont = "13px " + css("--cjk");
+        };
+        function draw() {
+          ctx.clearRect(0, 0, W, H);
+          ctx.strokeStyle = lineColor;
+          for (let i = 0; i < dots.length; i++) {
+            const a = dots[i];
+            if (!reduce) { a.x += a.vx; a.y += a.vy; if (a.x < 0 || a.x > W) a.vx *= -1; if (a.y < 0 || a.y > H) a.vy *= -1; }
+            for (let j = i + 1; j < dots.length; j++) {
+              const b = dots[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+              if (d < 80) { ctx.globalAlpha = (1 - d / 80) * 0.4; ctx.lineWidth = 0.6; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+            }
+          }
+          ctx.font = cjkFont;
+          ctx.fillStyle = glyphColor;
+          for (const a of dots) {
+            // Word nodes: a dot with its word beside it; the rest are plain dots.
+            ctx.globalAlpha = a.g ? 0.9 : 0.55;
+            ctx.beginPath(); ctx.arc(a.x, a.y, a.g ? 2.4 : a.r, 0, Math.PI * 2); ctx.fill();
+            if (a.g) ctx.fillText(a.g, a.x + 6, a.y + 4);
+          }
+          ctx.globalAlpha = 1;
+        }
+        function loop() { draw(); requestAnimationFrame(loop); }
+        readColors(); size();
+        if (reduce) draw(); else loop();
+        themeListeners.push(() => { readColors(); if (reduce) draw(); });
+        window.addEventListener("resize", () => { size(); if (reduce) draw(); });
+        if (document.fonts) document.fonts.ready.then(() => { readColors(); if (reduce) draw(); });
+
+        syncThemeUI();
+      })();
+    </script>
+  </body>
+</html>
